@@ -26,7 +26,7 @@ Lately I've been pivoting into AI infrastructure — the tooling, plumbing, and 
 
 ## 🚀 OSS Projects
 
-**[Diffle](https://diffle.dev)**
+**[Nittle](https://nittle.dev)**
 > local git diff viewer with ADO-style UI, inline comments, and LLM prompt export
 
 **[repo-sentinel](https://github.com/codywilliamson/repo-sentinel)**
