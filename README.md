@@ -9,9 +9,9 @@
   
   <br />
   
-  > *"In the beginning was the Word, and the Word was with God,*
-  > *and the Word was God."*
-  > — **John 1:1**
+  > *"Abide in me, and I in you. As the branch cannot bear fruit by itself,*
+  > *unless it abides in the vine, neither can you, unless you abide in me."*
+  > — **John 15:4 (ESV)**
 </div>
 
 ---
