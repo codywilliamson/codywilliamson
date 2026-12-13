@@ -15,14 +15,12 @@
 
 ---
 
-## Current Status
-
-@ **OneStream Software**, building distributed, cloud-native applications and orchestration workflows in Azure using C#, Durable Functions, and Angular, plus the CI/CD, serverless and IaC underneath them. On the side, I run **[Spectacle Software](https://spectaclesoftware.com)** for freelance projects.
+I build software that has to stay up, and tools that make building it feel lighter. By day I'm a senior engineer at **OneStream Software**, working on distributed systems in Azure. By night I'm making the tools I wish already existed, for me, my team and anyone else who finds them useful.
 
 Lately I'm:
 - stanning .NET
 - writing on [my blog](https://codywilliamson.com/blog)
-- growing Spectacle Software
+- growing [Spectacle Software](https://spectaclesoftware.com)
 - defining agentic engineering
 
 ---
