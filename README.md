@@ -18,7 +18,7 @@
 
 ## 💫 Current Status
 
-@ **OneStream Software**, building distributed, cloud-native applications and orchestration workflows in Azure using C#, Durable Functions, and Angular. On the side, I run **[Spectacle Software](https://spectaclesoftware.com)** for freelance projects.
+@ **OneStream Software**, building distributed, cloud-native applications and orchestration workflows in Azure using C#, Durable Functions, and Angular, plus the CI/CD, serverless and IaC underneath them. On the side, I run **[Spectacle Software](https://spectaclesoftware.com)** for freelance projects.
 
 Lately I'm:
 - stanning .NET
@@ -41,19 +41,6 @@ Lately I'm:
 
 **[dotnet-cli-template](https://github.com/codywilliamson/dotnet-cli-template)**
 > `dotnet new` templates for NativeAOT C# CLIs that ship as real OSS projects: tests, hardened CI, releases
-
----
-
-## 🧰 What I Do
-
-**Tooling, Automations & Developer Experience**
-> This is what I love most. Building tools, plugins, and workflows that take the friction out of development
-
-**Systems Design & Architecture**
-> Distributed systems, cloud-native patterns, orchestration workflows
-
-**Cloud Infrastructure**
-> Azure, CI/CD pipelines, serverless orchestration, IaC
 
 ---
 
