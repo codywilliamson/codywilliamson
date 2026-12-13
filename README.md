@@ -42,6 +42,12 @@ Lately I'm:
 **[dotnet-cli-template](https://github.com/codywilliamson/dotnet-cli-template)**
 > `dotnet new` templates for NativeAOT C# CLIs that ship as real OSS projects: tests, hardened CI, releases
 
+**[repo-sentinel](https://github.com/codywilliamson/repo-sentinel)**
+> reusable GitHub Actions workflow: Trivy + CodeQL scans, auto-issue creation, optional Copilot fix attempts
+
+**[commit-guard](https://github.com/codywilliamson/commit-guard)**
+> one-liner setup for conventional commits: local git hooks plus a reusable CI validation workflow
+
 ---
 
 <div align="center">
