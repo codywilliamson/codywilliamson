@@ -4,8 +4,7 @@
   
   **Husband, Father & Senior Software Engineer**
   
-  [![Portfolio](https://img.shields.io/badge/Portfolio-codywilliamson.com-blue?style=for-the-badge&logo=astro&logoColor=white)](https://codywilliamson.com)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/codywilliamson)
+  [Portfolio](https://codywilliamson.com) · [Blog](https://codywilliamson.com/blog) · [LinkedIn](https://linkedin.com/in/codywilliamson) · [Email](mailto:cody@spectaclesoftware.com)
   
   <br />
   
@@ -16,7 +15,7 @@
 
 ---
 
-## 💫 Current Status
+## Current Status
 
 @ **OneStream Software**, building distributed, cloud-native applications and orchestration workflows in Azure using C#, Durable Functions, and Angular, plus the CI/CD, serverless and IaC underneath them. On the side, I run **[Spectacle Software](https://spectaclesoftware.com)** for freelance projects.
 
@@ -28,7 +27,18 @@ Lately I'm:
 
 ---
 
-## 🚀 OSS Projects
+## Latest Posts
+
+<!-- BLOG-POST-LIST:START -->
+- [The Ambition Skill, Two Months In](https://codywilliamson.com/blog/ambition-skill/)
+- [skill-guard: A Linter for the Markdown We Feed Our Agents](https://codywilliamson.com/blog/skill-guard/)
+- [verified-refactor: The Fail Every Call Method as a Skill](https://codywilliamson.com/blog/verified-refactor-skill/)
+- [Fail Every Call: Borrowing from Formal Verification to Refactor Safely](https://codywilliamson.com/blog/fail-every-call/)
+<!-- BLOG-POST-LIST:END -->
+
+---
+
+## OSS Projects
 
 **[Nittle](https://nittle.dev)**
 > review your agent's diff line by line in a local ADO-style viewer, then send the comments back
@@ -47,18 +57,3 @@ Lately I'm:
 
 **[commit-guard](https://github.com/codywilliamson/commit-guard)**
 > one-liner setup for conventional commits: local git hooks plus a reusable CI validation workflow
-
----
-
-<div align="center">
-  
-  **💬 Let's Build Something Together**
-  
-  [![Email](https://img.shields.io/badge/Email-cody%40spectaclesoftware.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cody@spectaclesoftware.com)
-  [![Spectacle Software](https://img.shields.io/badge/Spectacle_Software-FF5D01?style=for-the-badge&logo=astro&logoColor=white)](https://spectaclesoftware.com)
-  
-  <br />
-  
-  ![Profile Views](https://komarev.com/ghpvc/?username=codywilliamson&color=blue&style=flat)
-  
-</div>
