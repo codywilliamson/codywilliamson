@@ -23,7 +23,7 @@
 Lately I'm:
 - stanning .NET
 - writing on [my blog](https://codywilliamson.com/blog)
-- growing [Spectacle Software](https://spectaclesoftware.com)
+- growing Spectacle Software
 - defining agentic engineering
 
 ---
