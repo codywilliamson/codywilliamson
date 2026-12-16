@@ -28,10 +28,10 @@ Lately I'm:
 ## Latest Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [The Ambition Skill, Two Months In](https://codywilliamson.com/blog/ambition-skill/)
-- [skill-guard: A Linter for the Markdown We Feed Our Agents](https://codywilliamson.com/blog/skill-guard/)
-- [verified-refactor: The Fail Every Call Method as a Skill](https://codywilliamson.com/blog/verified-refactor-skill/)
-- [Fail Every Call: Borrowing from Formal Verification to Refactor Safely](https://codywilliamson.com/blog/fail-every-call/)
+- [Your Agent Setup Deserves a Git Repo](https://codywilliamson.com/blog/track-your-agent-setup/)
+- [Durable Multi-Model Agent Workflows](https://codywilliamson.com/blog/durable-multi-model-agent-workflows/)
+- [Self-Hosted Cloud Agents on Azure](https://codywilliamson.com/blog/self-hosted-cloud-agents-on-azure/)
+- [Locking Down a Microsoft Foundry Workbench](https://codywilliamson.com/blog/locking-down-a-microsoft-foundry-workbench/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
